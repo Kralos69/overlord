@@ -1,0 +1,8 @@
+/target
+/node_modules
+/dist
+/.vite
+src-tauri/target
+*.log
+*.tsbuildinfo
+/public-release

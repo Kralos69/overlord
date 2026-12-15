@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["crates/overlord-protocol", "crates/overlord-engine", "src-tauri"]
+
+[profile.release]
+strip = "symbols"
